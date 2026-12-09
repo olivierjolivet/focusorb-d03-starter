@@ -56,7 +56,7 @@ button:focus-visible {
 }
 
 .container {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 2rem 1.5rem;
 }
@@ -103,7 +103,7 @@ section {
 }
 
 .hero {
-  padding: 1.5rem;
+  padding: 2.5rem;
   background-color: #ffffff;
   border: 1px solid #e3e4ef;
   border-radius: 12px;
@@ -129,6 +129,7 @@ section {
 
 .features {
   display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 
@@ -147,15 +148,17 @@ section {
 
 .testimonials {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   gap: 1.5rem;
 }
 
 .testimonials h2 {
+  flex-basis: 100%;
   margin-bottom: 0;
 }
 
 .testimonial {
+  flex: 1 1 280px;
   padding: 1.25rem 1.5rem;
   background-color: #ffffff;
   border-left: 4px solid #7c3aed;
@@ -173,15 +176,12 @@ section {
 
 .pricing-list {
   display: grid;
-  gap: 0.25rem;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem 1.5rem;
 }
 
 .pricing-list dt {
   font-weight: 700;
-}
-
-.pricing-list dd {
-  margin-bottom: 0.75rem;
 }
 
 .waitlist-form {
@@ -243,50 +243,4 @@ section {
   margin: 0;
   font-size: 0.875rem;
   color: #62657a;
-}
-
-@media (min-width: 768px) {
-  h1 {
-    font-size: 2.5rem;
-  }
-
-  .site-header {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .site-nav {
-    gap: 1.5rem;
-  }
-
-  .hero {
-    padding: 2.5rem;
-  }
-
-  .features {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .testimonials {
-    flex-direction: row;
-    flex-wrap: wrap;
-  }
-
-  .testimonials h2 {
-    flex-basis: 100%;
-  }
-
-  .testimonial {
-    flex: 1 1 280px;
-  }
-
-  .pricing-list {
-    grid-template-columns: auto 1fr;
-    gap: 0.75rem 1.5rem;
-  }
-
-  .pricing-list dd {
-    margin-bottom: 0;
-  }
 }
